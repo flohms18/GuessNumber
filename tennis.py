@@ -13,6 +13,16 @@ def intro():
             print("P1 chose to serve!")
             print("Taking the photo!")
             print("Warm-up on court...")
+            return True
+        elif Choice == "R":
+            print("P1 chose to receive!")
+            print("Taking the photo!")
+            print("Warm-up on court...")
+            return False
+        else :
+            while Choice != "S" or Choice != "R" :
+                print("Please select a proper value")
+                break
         
     else:
         print("P2 wins the tossing!")
@@ -22,6 +32,23 @@ def intro():
             print("P2 chose to serve!")
             print("Taking the photo!")
             print("Warm-up on court...")
+            return False
+        elif Choice == "R":
+            print("P1 chose to receive!")
+            print("Taking the photo!")
+            print("Warm-up on court...")
+            return True
+        else :
+            while Choice != "S" or Choice != "R" :
+                print("Please select a proper value")
+                break
 
-intro()        
+def Start():
+    if intro() == True:
+        print("P1 to serve")
+    else:
+        print("P2 to serve")
+
+
+Start()
 
